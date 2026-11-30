@@ -1,0 +1,109 @@
+=====================================================================
+
+CREDENCIAIS DE ACESSO E DADOS DE TESTE - MEDCLINIC CRM
+
+=====================================================================
+
+
+
+1. ADMINISTRADOR
+
+---------------------------------------------------------------------
+
+- Nome: Anthony Mendes Biffi
+
+- E-mail: anthonymendesbiffi@gmail.com
+
+- Senha: (definida na criação do usuário no Supabase Auth)
+
+- Papel: Administrador (admin)
+
+
+
+2. MÉDICOS (Seed - seed_dados_teste.sql)
+
+---------------------------------------------------------------------
+
+- Nome: Dra. Mariana Costa (Cardiologia | CRM-SP 145820)
+
+- E-mail: mariana.costa@medclinic.test
+
+- Senha: @Texto1234 (ou a senha que você definiu no modal Create user)
+
+- Papel: Médico (doctor)
+
+
+
+- Nome: Dr. Rafael Almeida (Ortopedia | CRM-SP 189341)
+
+- E-mail: rafael.almeida@medclinic.test
+
+- Senha: @Texto1234 (ou a senha que você definiu no modal Create user)
+
+- Papel: Médico (doctor)
+
+
+
+- Nome: Dra. Camila Nogueira (Dermatologia | CRM-SP 203415)
+
+- E-mail: camila.nogueira@medclinic.test
+
+- Senha: @Texto1234 (ou a senha que você definiu no modal Create user)
+
+- Papel: Médico (doctor)
+
+
+
+3. PACIENTES (Seed - seed_dados_teste.sql)
+
+---------------------------------------------------------------------
+
+Obs.: Os registros abaixo foram inseridos diretamente na tabela 
+
+public.patients para compor o histórico de consultas. Para logar 
+
+como paciente e tirar os prints, crie uma conta nova pela tela 
+
+de cadastro (/register) ou adicione estes e-mails no Supabase Auth.
+
+
+
+- Nome: Lucas Pereira Santos (CPF: 12345678901)
+
+- E-mail: lucas.pereira@paciente.test
+
+- Senha: (sem login no Auth — apenas registro na tabela patients)
+
+- Papel: Paciente (patient)
+
+
+
+- Nome: Beatriz Oliveira Lima (CPF: 23456789012)
+
+- E-mail: beatriz.lima@paciente.test
+
+- Senha: (sem login no Auth — apenas registro na tabela patients)
+
+- Papel: Paciente (patient)
+
+
+
+- Nome: Gabriel Souza Martins (CPF: 34567890123)
+
+- E-mail: gabriel.martins@paciente.test
+
+- Senha: (sem login no Auth — apenas registro na tabela patients)
+
+- Papel: Paciente (patient)
+
+
+
+4. CONTAS ANTERIORES JÁ EXISTENTES NO SUPABASE AUTH
+
+---------------------------------------------------------------------
+
+- E-mail: anthonybiffi@protonmail.com | Papel: Paciente (patient)
+
+- E-mail: anthony@gmail.com | Papel: Médico (doctor)
+
+=====================================================================

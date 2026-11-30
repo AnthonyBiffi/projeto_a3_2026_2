@@ -32,7 +32,7 @@ export function AuthProvider({ children }) {
   useEffect(() => {
     if (!session) {
       setMe(null);
-      setProfileError(null);
+      setProfileError(null); 
       setProfileLoading(false);
       return;
     }
