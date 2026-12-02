@@ -1,4 +1,4 @@
-import { ArrowLeft, HeartPulse, ShieldCheck, Sparkles } from 'lucide-react';
+import { ArrowLeft, ShieldCheck, Sparkles } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { brand } from '../../config/brand';
 
@@ -10,11 +10,8 @@ export default function AuthLayout({ eyebrow, title, description, children, foot
         <div className="absolute -right-16 top-24 h-72 w-72 rounded-full border border-white/10" />
         <div className="absolute -bottom-48 -left-20 h-96 w-96 rounded-full bg-white/5 blur-2xl" />
 
-        <Link to="/" className="relative inline-flex w-fit items-center gap-3 text-lg font-bold tracking-tight text-white no-underline">
-          <span className="grid h-11 w-11 place-items-center rounded-2xl bg-white/15 ring-1 ring-white/20">
-            <HeartPulse className="h-6 w-6" aria-hidden />
-          </span>
-          {brand.name}
+        <Link to="/" className="relative inline-flex w-fit items-center rounded-xl bg-white px-3 py-2 no-underline" aria-label={`${brand.name} - Página inicial`}>
+          <img src={brand.logo} alt={brand.name} className="h-16 w-auto xl:h-20" />
         </Link>
 
         <div className="relative max-w-xl py-16">
@@ -42,9 +39,8 @@ export default function AuthLayout({ eyebrow, title, description, children, foot
 
       <section className="flex min-h-screen flex-col px-5 py-5 sm:px-8 lg:px-12 xl:px-20">
         <header className="flex items-center justify-between lg:justify-end">
-          <Link to="/" className="inline-flex items-center gap-2 text-sm font-semibold text-ink/65 no-underline transition hover:text-brand-700 lg:hidden">
-            <HeartPulse className="h-5 w-5 text-brand-600" aria-hidden />
-            {brand.name}
+          <Link to="/" className="inline-flex items-center lg:hidden" aria-label={`${brand.name} - Página inicial`}>
+            <img src={brand.logo} alt={brand.name} className="h-14 w-auto" />
           </Link>
           <Link to="/" className="inline-flex items-center gap-2 text-sm font-medium text-ink/60 no-underline transition hover:text-brand-700">
             <ArrowLeft className="h-4 w-4" aria-hidden />
